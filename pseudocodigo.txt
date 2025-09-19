@@ -1,0 +1,40 @@
+PSEUDOCÓDIGO:
+
+INICIO
+
+  // --- 1. DECLARACIÓN DE VARIABLES ---
+  Declarar Variable Numérica: temperaturaFahrenheit
+  Declarar Variable Numérica: temperaturaKelvin
+  
+  // Se declara la variable que controlará el bucle.
+  // Inicia sin un valor numérico definido.
+  Declarar Variable Numérica: temperaturaCelsius
+
+
+  // --- 2. ENTRADA Y VALIDACIÓN DE DATOS ---
+  // El bucle se repite mientras la variable no contenga un número.
+  INICIAR BUCLE (mientras temperaturaCelsius NO sea un número)
+
+    // Se solicita el dato dentro del bucle.
+    Solicitar al usuario que "Ingrese la temperatura en grados Celsius".
+    Intentar convertir la entrada del usuario a un número y guardar en temperaturaCelsius.
+
+    // Si después de intentar, sigue sin ser un número, se muestra un error.
+    SI (temperaturaCelsius sigue sin ser un número) ENTONCES
+      Mostrar mensaje de error: "Entrada inválida. Por favor, ingrese solo números."
+    FIN SI
+
+  FIN BUCLE // El programa solo sale de aquí cuando el usuario ingresa un número.
+
+
+  // --- 3. PROCESO / CÁLCULOS ---
+  // Este código solo se ejecuta después de tener una entrada válida.
+  Calcular temperaturaFahrenheit = (temperaturaCelsius * 9/5) + 32.
+  Calcular temperaturaKelvin = temperaturaCelsius + 273.15.
+
+
+  // --- 4. SALIDA DE RESULTADOS ---
+  Mostrar "Grados Fahrenheit: " + temperaturaFahrenheit.
+  Mostrar "Grados Kelvin: " + temperaturaKelvin.
+
+FIN
